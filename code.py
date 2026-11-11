@@ -59,9 +59,6 @@ mask = mask.values
 # Select the surface ocean temperature layer from the NetCDF data.
 surface_temp = ds["temp"].isel(s_rho=-1)
 
-# Earth's approximate radius in meters, used to calculate geographic distances.
-earth_radius = 6371000
-
 # Convert latitude and longitude coordinates into 3D Cartesian coordinates.
 # This allows the KDTree to find the geographically nearest grid point.
 def to_xyz(latitude, longitude):
