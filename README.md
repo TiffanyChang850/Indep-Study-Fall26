@@ -2,7 +2,7 @@
 Results for the project from Independent Study in Fall 2026
 ## Marine Animal Sightings and Ocean Temperature Analysis ##
 ### 1. Overview ###
-This project combines marine animal occurrence records with ocean temperature data to explore the relationship between recorded sightings and local ocean conditions. The primary dataset contains visual detections of Snubfin Dolphins (Orcaella heinsohni) in the Kimberley Region of Western Australia from 2004 to 2020.
+This independent study explores the relationship between snubfin dolphin sightings and ocean temperature in the Kimberley region of Western Australia. The project combines animal occurrence records from the Ocean Biodiversity Information System (OBIS) with ocean temperature data from CSIRO to create an integrated dataset linking sightings to nearby environmental conditions. Using data processing, geographic matching, and interactive visualization, the study aims to make large-scale marine tracking data more accessible and support the exploration of potential patterns in animal distribution over time and space.
 
 
 Data source: Ocean Biodiversity Information System (OBIS)
